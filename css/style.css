@@ -1,0 +1,333 @@
+/* === Fondo general del sitio === */
+body {
+    background: url("../img/space-bg.png") no-repeat center center fixed;
+    background-size: cover; /* Escala la imagen a toda la pantalla */
+    background-color: #000; /* Color de respaldo si tarda en cargar */
+    color: #ffffff;
+    font-family: 'Trebuchet MS', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Capa semitransparente para legibilidad del texto */
+.overlay {
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+
+/* Centrado del contenido principal */
+.home-container {
+    text-align: center;
+    margin-top: 10%;
+}
+
+.home-container h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #00ffff;
+    text-shadow: 0 0 20px #00ffff;
+}
+
+.home-container p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+/* === Botón de juego retro === */
+.btn-play {
+    font-family: 'Press Start 2P', cursive;
+    background-color: #00ffff;
+    color: #000;
+    border: none;
+    padding: 15px 25px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 15px #00ffff;
+    transition: all 0.3s ease-in-out;
+    animation: floatButton 3s ease-in-out infinite;
+}
+
+.btn-play:hover {
+    background-color: #00bfbf;
+    color: white;
+    box-shadow: 0 0 25px #00ffff, 0 0 50px #00ffff;
+    transform: scale(1.05);
+}
+
+
+.btn-play:hover {
+    background-color: #00bfbf;
+    color: white;
+}
+
+/*Fuente 8-bit para el título principal*/
+.title-8bit {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 2.5rem;
+    color: #00ffff;
+    text-shadow:
+        -2px -2px 0 #000,
+        2px -2px 0 #000,
+        -2px 2px 0 #000,
+        2px 2px 0 #000;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+
+    /* Efecto de flotación */
+    animation: floatTitle 4s ease-in-out infinite;
+}
+
+
+/* === Animación flotante para el título === */
+@keyframes floatTitle {
+    0% {
+        transform: translateY(0px);
+        text-shadow:
+            -2px -2px 0 #000,
+            2px -2px 0 #000,
+            -2px 2px 0 #000,
+            2px 2px 0 #000;
+    }
+    50% {
+        transform: translateY(-10px);
+        text-shadow:
+            -2px -2px 5px #00ffff,
+            2px -2px 5px #00ffff,
+            -2px 2px 5px #00ffff,
+            2px 2px 5px #00ffff;
+    }
+    100% {
+        transform: translateY(0px);
+        text-shadow:
+            -2px -2px 0 #000,
+            2px -2px 0 #000,
+            -2px 2px 0 #000,
+            2px 2px 0 #000;
+    }
+}
+
+form select, 
+form input[type="checkbox"] {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+}
+
+.alert {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    max-width: 400px;
+    margin: 20px auto;
+    background-color: rgba(0, 255, 255, 0.2);
+    color: #00ffff;
+    border: 1px solid #00ffff;
+}
+
+#preferencesForm {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+select.form-select {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #00ffff;
+    color: #000;
+    font-size: 0.8rem;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+
+/*  NAVBAR ESTILO 8-BIT  */
+.navbar {
+    background-color: #0a6464 !important; /* tono del planeta */
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+    border-bottom: 2px solid #00ffff;
+}
+
+.navbar-brand {
+    color: #00ffff !important;
+    text-shadow: 0 0 8px #00ffff;
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 15px #00ffff;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    text-transform: uppercase;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #00ffff !important;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.navbar-toggler {
+    border-color: #00ffff;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* === ÁREA DE JUEGO === */
+#gameArea {
+    position: relative;
+    width: 800px;
+    height: 500px;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+#gameInfo, #scoreBoard {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #00ffff;
+}
+
+#scoreBoard span {
+    color: #ffffff;
+}
+
+/* === UFOs del área de juego === */
+.gameUfo {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    image-rendering: pixelated; /* mantiene el estilo retro */
+    transition: transform 0.1s;
+    pointer-events: none;
+}
+
+/* === NAVE DEL JUGADOR (X-WING) === */
+#player {
+    position: absolute;
+    width: 70px;
+    height: auto;
+    image-rendering: pixelated;
+    bottom: 10px;
+    filter: drop-shadow(0 0 6px #00ffff);
+}
+
+
+/* === MISIL === */
+.missile {
+    position: absolute;
+    width: 5px;
+    height: 15px;
+    background-color: #ff0000;
+    border-radius: 2px;
+    box-shadow: 0 0 5px #ff0000;
+}
+
+#timeLeft {
+    color: #ff3333;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+
+#playerName {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    background: rgba(0, 0, 0, 0.8);
+    color: #00ffff;
+    border: 1px solid #00ffff;
+}
+
+#playerName::placeholder {
+    color: #008b8b;
+}
+
+
+table {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    text-align: center;
+    border: 1px solid #00ffff !important;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+th {
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+td {
+    color: #ffffff;
+}
+
+/* === FORMULARIO REGISTER === */
+#registerForm input {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    background: rgba(0, 0, 0, 0.8);
+    color: #00ffff;
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+#registerForm input::placeholder {
+    color: #008b8b;
+}
+
+#registerForm label {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    color: #00ffff;
+    text-transform: uppercase;
+}
+
+/* === FORMULARIO LOGIN === */
+#loginForm input {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    background: rgba(0, 0, 0, 0.8);
+    color: #00ffff;
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+#loginForm input::placeholder {
+    color: #008b8b;
+}
+
+#loginForm label {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.6rem;
+    color: #00ffff;
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
